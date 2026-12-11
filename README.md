@@ -18,7 +18,7 @@ I am a results-driven Software Development Engineer in Test (SDET) with 4.5 year
 <!-- AI-ROLE:START -->
 **Systems Engineer @ Infosys**
 <!-- AI-ROLE:END -->
-*Oct 2021 - Present* (<!-- DURATION:START -->5 years, 1 month, 15 days<!-- DURATION:END -->)
+*Oct 2021 - Present* (<!-- DURATION:START -->5 years, 1 month, 16 days<!-- DURATION:END -->)
 
 <!-- AI-STACK:START -->
 - **Core Stack:** ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Selenium WebDriver](https://img.shields.io/badge/Selenium_WebDriver-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Appium](https://img.shields.io/badge/Appium-5DADE2?style=for-the-badge&logo=appium&logoColor=white) ![WinAppDriver](https://img.shields.io/badge/WinAppDriver-0078D4?style=for-the-badge&logo=windows&logoColor=white) ![REST Assured](https://img.shields.io/badge/REST_Assured-2E8B57?style=for-the-badge&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![TestNG](https://img.shields.io/badge/TestNG-B31B1B?style=for-the-badge&logo=testng&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-2C526F?style=for-the-badge&logo=jenkins&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-232F3E?style=for-the-badge&logo=apache-kafka&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
@@ -80,7 +80,7 @@ I am a results-driven Software Development Engineer in Test (SDET) with 4.5 year
 
 <!-- AI-PROJECT:START -->
 ### 👉 [WealthSync](https://github.com/justaman045/WealthSync)
-A privacy-first AI finance app featuring automated SMS transaction parsing, 24 asset tracking types, and native Flutter architecture.
+A modern, privacy-first financial companion that combines beautiful design with powerful automation, on-device OCR SMS parsing, and complete 24 asset tracking.
 <!-- AI-PROJECT:END -->
 
 ---
@@ -90,9 +90,9 @@ A privacy-first AI finance app featuring automated SMS transaction parsing, 24 a
 <!-- RECENT-REPOS:START -->
 | 📂 Repository | 📄 Description | 📅 Last Updated |
 | :--- | :--- | :--- |
+| **[Portfolio-v2](https://github.com/justaman045/Portfolio-v2)** | No description | Dec 11, 2026 |
+| **[justaman045](https://github.com/justaman045/justaman045)** | Personal profile README showcasing my work as an SDET (Java), cross-platform Flutter developer, and ... | Dec 10, 2026 |
 | **[SaaSWaitlist](https://github.com/justaman045/SaaSWaitlist)** | Discover, showcase, and join waitlists for upcoming SaaS products. A Next.js 16 + Firebase platform ... | Dec 9, 2026 |
-| **[WealthSync](https://github.com/justaman045/WealthSync)** | Privacy-first AI finance app with SMS auto-parsing & 24 asset tracking | Dec 9, 2026 |
-| **[justaman045](https://github.com/justaman045/justaman045)** | Personal profile README showcasing my work as an SDET (Java), cross-platform Flutter developer, and ... | Dec 9, 2026 |
 
 <!-- RECENT-REPOS:END -->
 
@@ -112,11 +112,11 @@ A privacy-first AI finance app featuring automated SMS transaction parsing, 24 a
 
 <!-- AI-CONNECT:START -->
 - 💼 **LinkedIn:** [https://linkedin.com/in/justaman045](https://linkedin.com/in/justaman045)
-- 🌐 **Portfolio:** [https://justaman045.vercel.app](https://justaman045.vercel.app)
 - 🐙 **GitHub:** [https://github.com/justaman045](https://github.com/justaman045)
-- 🐦 **X/Twitter:** [https://twitter.com/justaman045](https://twitter.com/justaman045)
+- ���� **X/Twitter:** [https://twitter.com/justaman045](https://twitter.com/justaman045)
 - ✍️ **Dev.to:** [https://dev.to/justaman045](https://dev.to/justaman045)
 - 📝 **Hashnode:** [https://justaman045.hashnode.dev](https://justaman045.hashnode.dev)
+- 🌐 **Portfolio:** [https://justaman045.vercel.app](https://justaman045.vercel.app)
 <!-- AI-CONNECT:END -->
 
 ---
