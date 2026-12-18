@@ -8,7 +8,7 @@
 
 
 <!-- AI-SUMMARY:START -->
-I am a results-driven Software Development Engineer in Test (SDET) with 4.5 years of experience designing scalable automated testing frameworks across API, mobile, desktop, and manual domains for enterprise retail and supply chain systems. Beyond my core QA engineering expertise, I actively build full-stack and AI-powered applications like WealthSync and SaaSWaitlist, showcasing my passion for continuous learning and robust software craftsmanship. Recently, I've been active on GitHub working on repository planning tools and expanding my technical boundaries.
+I am a results-driven Software Development Engineer in Test (SDET) with 4.5 years of experience designing scalable automated testing frameworks across API, mobile, desktop, and manual domains for enterprise retail and supply chain systems. Beyond my core QA engineering expertise, I actively build full-stack and AI-powered applications like WealthSync and SaaSWaitlist, showcasing my passion for continuous learning and robust software craftsmanship. Recently, I've been active on GitHub working on cross-platform productivity and automation tools like InstagramTools and WealthSync.
 <!-- AI-SUMMARY:END -->
 
 ---
@@ -18,7 +18,7 @@ I am a results-driven Software Development Engineer in Test (SDET) with 4.5 year
 <!-- AI-ROLE:START -->
 **Systems Engineer @ Infosys**
 <!-- AI-ROLE:END -->
-*Oct 2021 - Present* (<!-- DURATION:START -->5 years, 1 month, 22 days<!-- DURATION:END -->)
+*Oct 2021 - Present* (<!-- DURATION:START -->5 years, 1 month, 23 days<!-- DURATION:END -->)
 
 <!-- AI-STACK:START -->
 - **Core Stack:** ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Selenium WebDriver](https://img.shields.io/badge/Selenium_WebDriver-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Appium](https://img.shields.io/badge/Appium-5DADE2?style=for-the-badge&logo=appium&logoColor=white) ![WinAppDriver](https://img.shields.io/badge/WinAppDriver-0078D4?style=for-the-badge&logo=windows&logoColor=white) ![REST Assured](https://img.shields.io/badge/REST_Assured-2E8B57?style=for-the-badge&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![TestNG](https://img.shields.io/badge/TestNG-B31B1B?style=for-the-badge&logo=testng&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-2C526F?style=for-the-badge&logo=jenkins&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-232F3E?style=for-the-badge&logo=apache-kafka&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
@@ -68,10 +68,10 @@ I am a results-driven Software Development Engineer in Test (SDET) with 4.5 year
 | 🌟 Project | 📖 Description | ⭐ Stars | 🗒 Created |
 | :--- | :--- | :--- | :--- |
 | **[WealthSync](https://github.com/justaman045/WealthSync)** | Privacy-first AI finance app with SMS auto-parsing & 24 asset tracking | 3 | 2025-11-07 |
+| **[Nexus](https://github.com/justaman045/Nexus)** | Modern software marketplace with Razorpay + Stripe & admin portal | 0 | 2026-02-19 |
 | **[ytmusic-liked-player](https://github.com/justaman045/ytmusic-liked-player)** | Download your YouTube Music liked library, then play it like Spotify — locally. Multi-account TUI + ... | 0 | 2026-08-13 |
 | **[InstagramTools](https://github.com/justaman045/InstagramTools)** | Chrome side-panel extension for Instagram follow-graph management using your own logged-in session | 0 | 2026-12-12 |
 | **[SaaSWaitlist](https://github.com/justaman045/SaaSWaitlist)** | Discover, showcase, and join waitlists for upcoming SaaS products. A Next.js 16 + Firebase platform ... | 0 | 2025-12-08 |
-| **[Nexus](https://github.com/justaman045/Nexus)** | Modern software marketplace with Razorpay + Stripe & admin portal | 0 | 2026-02-19 |
 | **[github-repo-planner](https://github.com/justaman045/github-repo-planner)** | Standalone GitHub Repo Planner MVP — arrange repos on a canvas, plan lifecycle stages, map relations... | 0 | 2026-11-20 |
 
 <!-- TOP-PROJECTS:END -->
@@ -80,7 +80,7 @@ I am a results-driven Software Development Engineer in Test (SDET) with 4.5 year
 
 <!-- AI-PROJECT:START -->
 ### 👉 [WealthSync](https://github.com/justaman045/WealthSync)
-A privacy-first, offline-ready personal finance mobile app built with Flutter, featuring AI-powered SMS auto-parsing, 24 asset tracking, and native UPI integration.
+A privacy-first, offline-ready financial companion built with Flutter, featuring AI-powered SMS auto-parsing, 24 asset types, and native UPI integration.
 <!-- AI-PROJECT:END -->
 
 ---
@@ -90,9 +90,9 @@ A privacy-first, offline-ready personal finance mobile app built with Flutter, f
 <!-- RECENT-REPOS:START -->
 | 📂 Repository | 📄 Description | 📅 Last Updated |
 | :--- | :--- | :--- |
+| **[Nexus](https://github.com/justaman045/Nexus)** | Modern software marketplace with Razorpay + Stripe & admin portal | Dec 17, 2026 |
+| **[justaman045](https://github.com/justaman045/justaman045)** | Personal profile README showcasing my work as an SDET (Java), cross-platform Flutter developer, and ... | Dec 17, 2026 |
 | **[Portfolio-v2](https://github.com/justaman045/Portfolio-v2)** | No description | Dec 17, 2026 |
-| **[ytmusic-liked-player](https://github.com/justaman045/ytmusic-liked-player)** | Download your YouTube Music liked library, then play it like Spotify — locally. Multi-account TUI + ... | Dec 16, 2026 |
-| **[justaman045](https://github.com/justaman045/justaman045)** | Personal profile README showcasing my work as an SDET (Java), cross-platform Flutter developer, and ... | Dec 16, 2026 |
 
 <!-- RECENT-REPOS:END -->
 
@@ -113,7 +113,7 @@ A privacy-first, offline-ready personal finance mobile app built with Flutter, f
 <!-- AI-CONNECT:START -->
 - 💼 **LinkedIn:** [https://linkedin.com/in/justaman045](https://linkedin.com/in/justaman045)
 - 🐙 **GitHub:** [https://github.com/justaman045](https://github.com/justaman045)
-- 🐦 **X/Twitter:** [https://twitter.com/justaman045](https://twitter.com/justaman045)
+- 🐦 **X/Twitter:** [https://x.com/justaman045](https://x.com/justaman045)
 - ✍️ **Dev.to:** [https://dev.to/justaman045](https://dev.to/justaman045)
 - 📝 **Hashnode:** [https://justaman045.hashnode.dev](https://justaman045.hashnode.dev)
 - 🌐 **Portfolio:** [https://justaman045.vercel.app](https://justaman045.vercel.app)
